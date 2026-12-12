@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.codivora.education.11.07_modern_backend_production_qa</groupId>
+    <artifactId>interview-modern-backend-examples</artifactId>
+    <version>1.0.0</version>
+  </parent>
+  <artifactId>modern</artifactId>
+</project>

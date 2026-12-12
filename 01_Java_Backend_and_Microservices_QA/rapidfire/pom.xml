@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.codivora.education.11.01_java_backend_and_microservices_qa</groupId>
+    <artifactId>interview-backend-qa-examples</artifactId>
+    <version>1.0.0</version>
+  </parent>
+  <artifactId>rapidfire</artifactId>
+</project>

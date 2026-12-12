@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.codivora.education.11.04_jvm_transactional_patterns_45q_qa</groupId>
+    <artifactId>interview-jvm-tx-qa-examples</artifactId>
+    <version>1.0.0</version>
+  </parent>
+  <artifactId>jvmtx</artifactId>
+</project>
